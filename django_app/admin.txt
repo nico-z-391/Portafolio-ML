@@ -1,0 +1,3 @@
+user = eladmin04
+email = eladmin@admin.com
+contraseña = admin123456
