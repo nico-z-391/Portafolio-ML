@@ -35,3 +35,6 @@ db.sqlite3
 # Misc
 .env.local
 .env.*.local
+
+# Credentials
+admin.txt
