@@ -22,3 +22,6 @@ htmlcov/
 # Misc
 .DS_Store
 *.log
+
+# otros
+admin.txt
